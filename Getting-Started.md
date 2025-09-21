@@ -12,42 +12,7 @@ Before you begin, ensure you have the following installed:
 ## Installation & Setup
 
 Follow these steps to get the application running:
-
-1.  **Clone the Repository**
-    ```bash
-    git clone https://github.com/your-username/your-repo-name.git
-    cd your-repo-name
-    ```
-
-2.  **Create a Virtual Environment (Recommended)**
-    ```bash
-    # On Windows
-    python -m venv venv
-    .\venv\Scripts\activate
-
-    # On macOS/Linux
-    python3 -m venv venv
-    source venv/bin/activate
-    ```
-
-3.  **Install Dependencies**
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-4.  **Set Up Environment Variables**
-    The app needs an OpenAI API key for generating embeddings.
-    *   Create a `.env` file in the root directory.
-    *   Add your API key to it:
-        ```
-        OPENAI_API_KEY='your-openai-api-key-here'
-        ```
-    *   **Important:** Never commit your `.env` file to GitHub! It is already included in `.gitignore`.
-
-5.  **Run the Application**
-    ```bash
-    streamlit run app.py
-    ```
+1.  **Click on the URL provided**
     The application will open in your default web browser at `http://localhost:8501`.
 
 ## 🚀 Quick Start
